@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sample000001",
+    "status": "open",
+    "location": "Colombo",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "sample000002",
+    "status": "open",
+    "location": "Colombo",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "sample000003",
+    "status": "open",
+    "location": "Galle",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  }
+]

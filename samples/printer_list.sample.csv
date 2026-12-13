@@ -1,0 +1,4 @@
+TicketID,FullURL,Location
+sample000001,https://tickets.example.org/?t=sample000001,Colombo
+sample000002,https://tickets.example.org/?t=sample000002,Colombo
+sample000003,https://tickets.example.org/?t=sample000003,Galle

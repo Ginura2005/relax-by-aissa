@@ -1,0 +1,7 @@
+{
+  "name": "RELAX by AISSA",
+  "description": "High-security musical event registration and access control system with a luxury black and gold aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
